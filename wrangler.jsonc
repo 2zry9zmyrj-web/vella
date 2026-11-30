@@ -2,16 +2,8 @@
   "name": "vella",
   "main": "_worker.js",
   "compatibility_date": "2026-11-30",
-  "assets": {
-    "directory": "./public",
-    "binding": "ASSETS",
-    "run_worker_first": true
-  },
-  "kv_namespaces": [
-    {
-      "binding": "VELLA_DATA",
-      "id": "c578ff14feac470e8e8ee9b35c5abf4d"
-    }
-  ],
+  "assets": {"directory": "./public", "binding": "ASSETS", "run_worker_first": true},
+  "kv_namespaces": [{"binding": "VELLA_DATA", "id": "c578ff14feac470e8e8ee9b35c5abf4d"}],
+  "d1_databases": [{"binding": "DB", "database_name": "vella-db", "database_id": "e47ad530-5464-474e-9eef-49045041e34a"}],
   "keep_vars": true
 }
